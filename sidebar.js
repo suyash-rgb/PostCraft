@@ -56,7 +56,7 @@ richEditor.addEventListener('mouseup', (e) => {
 // Sync to LinkedIn
 syncBtn.addEventListener('click', () => {
     const content = richEditor.innerText;
-    window.parent.postMessage({
+    window.top.postMessage({
         type: 'POSTCRAFT_SYNC',
         content: content
     }, '*');

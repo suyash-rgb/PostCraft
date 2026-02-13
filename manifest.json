@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "PostCraft: LinkedIn Formatting",
-  "version": "1.0",
+  "version": "1.10",
   "description": "Enhanced formatting for LinkedIn posts: Bold, Italic, Math Symbols, and AI assistance.",
   "permissions": [
     "storage",
@@ -10,27 +10,25 @@
   "content_scripts": [
     {
       "matches": [
-        "https://www.linkedin.com/*"
+        "*://*.linkedin.com/*"
       ],
       "js": [
+        "formatter.js",
         "content.js"
       ],
-      "css": [
-        "inject.css"
-      ]
+      "run_at": "document_end"
     }
   ],
   "web_accessible_resources": [
     {
       "resources": [
         "sidebar.html",
-        "sidebar.js",
         "sidebar.css",
-        "formatter.js",
-        "icons/*"
+        "sidebar.js",
+        "formatter.js"
       ],
       "matches": [
-        "https://www.linkedin.com/*"
+        "<all_urls>"
       ]
     }
   ],

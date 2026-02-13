@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PostCraft Editor</title>
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+
+<body>
+    <div class="sidebar-wrapper">
+        <header>
+            <div class="logo">
+                <span class="logo-emoji">✨</span>
+                <h1>PostCraft</h1>
+            </div>
+            <button id="ai-rewrite-btn" class="secondary-btn">AI Rewrite</button>
+        </header>
+
+        <div class="editor-section">
+            <div id="rich-editor" contenteditable="true" placeholder="Start crafting your masterpiece..."></div>
+        </div>
+
+        <div class="toolbar">
+            <button data-format="bold">B</button>
+            <button data-format="italic">I</button>
+            <button data-format="math">Σ</button>
+            <button data-format="emoji">😊</button>
+        </div>
+
+        <div id="format-popup" class="hidden">
+            <button data-transform="bold">Bold</button>
+            <button data-transform="italic">Italic</button>
+            <button data-transform="script">Script</button>
+            <button data-transform="monospace">Mono</button>
+        </div>
+
+        <div class="math-section hidden" id="math-panel">
+            <h3>Math Symbols</h3>
+            <div class="math-grid">
+                <span>√</span><span>∞</span><span>π</span><span>Σ</span><span>∫</span><span>±</span>
+                <span>²</span><span>³</span><span>ⁿ</span><span>₀</span><span>₁</span><span>₂</span>
+                <span>α</span><span>β</span><span>γ</span><span>δ</span><span>ε</span><span>θ</span>
+                <span>λ</span><span>μ</span><span>σ</span><span>ω</span><span>Δ</span><span>Ω</span>
+                <span>≠</span><span>≈</span><span>≤</span><span>≥</span><span>→</span><span>⇒</span>
+            </div>
+        </div>
+
+        <footer>
+            <button id="sync-btn" class="primary-btn">Sync to Post</button>
+        </footer>
+    </div>
+    <script src="formatter.js"></script>
+    <script src="sidebar.js"></script>
+</body>
+
+</html>

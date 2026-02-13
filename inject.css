@@ -1,0 +1,23 @@
+/* content.css - Styles for the injected sidebar container */
+#postcraft-sidebar-container {
+  position: fixed;
+  top: 0;
+  right: -400px;
+  width: 400px;
+  height: 100vh;
+  z-index: 999999;
+  background: white;
+  box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+  transition: right 0.3s ease-in-out;
+  border-left: 1px solid #e0e0e0;
+}
+
+#postcraft-sidebar-container.active {
+  right: 0;
+}
+
+#postcraft-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
